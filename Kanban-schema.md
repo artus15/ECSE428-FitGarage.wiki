@@ -1,0 +1,1 @@
+![KNABAN](https://github.com/artus15/ECSE428-FitGarage/blob/main/documentation/Kanban.png)
