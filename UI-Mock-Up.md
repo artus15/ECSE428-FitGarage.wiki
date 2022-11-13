@@ -8,9 +8,9 @@
 
 ### After login (admin) 
 
-## View All Classes 
+## View Classes 
 
-## View User's Bookings 
+## View/Cancel User's Bookings 
 
 ## Edit Account and Add Credits 
 
