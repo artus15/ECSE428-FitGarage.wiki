@@ -8,7 +8,7 @@
 
 ### After login (admin) 
 
-## View Classes 
+## View/Book Classes 
 
 ## View/Cancel User's Bookings 
 
