@@ -1,5 +1,14 @@
 # UI Mock Up 
 
+## Sign Up
+
+<img width="866" alt="Screen Shot 2022-11-13 at 7 14 15 PM" src="https://user-images.githubusercontent.com/72562504/201552150-c64ee393-a58c-448d-83de-d0859c4b9f64.png">
+
+## Log In
+
+<img width="865" alt="Screen Shot 2022-11-13 at 7 14 26 PM" src="https://user-images.githubusercontent.com/72562504/201552157-22b75755-51b7-49e8-8e6b-b1f28574a45b.png">
+
+
 ## Landing / Homepage 
 
 ### Before login 
