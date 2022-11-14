@@ -16,21 +16,33 @@
 <img width="900" alt="Screen Shot 2022-11-13 at 6 44 32 PM" src="https://user-images.githubusercontent.com/72562504/201550883-4a2f3e4a-8878-43cc-857d-46310180ae09.png">
 
 
-## View/Book Classes 
+## View/Book Classes (User)
 
 <img width="900" alt="Screen Shot 2022-11-13 at 6 44 51 PM" src="https://user-images.githubusercontent.com/72562504/201550946-a84192d2-2354-4ccb-b160-28d44289bad2.png">
 
-## View/Cancel User's Bookings 
+## View/Cancel Bookings (User)
 
 <img width="901" alt="Screen Shot 2022-11-13 at 6 44 42 PM" src="https://user-images.githubusercontent.com/72562504/201550934-9217900d-06fa-4f10-bd61-b283a0a78137.png">
 
-## Edit Account and Add Credits 
+## Edit Account and Add Credits (User)
 
 <img width="904" alt="Screen Shot 2022-11-13 at 6 45 12 PM" src="https://user-images.githubusercontent.com/72562504/201550957-dac71e79-01c9-44d0-8bc2-7a86524d9641.png">
 
-## Class Description and Reviews
+## Class Description and Reviews (User)
 
-<img width="899" alt="Screen Shot 2022-11-13 at 6 44 59 PM" src="https://user-images.githubusercontent.com/72562504/201550969-895d4e97-d723-4cb6-8b7b-a749977e3a03.png">
+<img width="903" alt="Screen Shot 2022-11-13 at 7 05 04 PM" src="https://user-images.githubusercontent.com/72562504/201551770-1ddc7d1a-60cf-4c5a-b2a9-5f0152bb2268.png">
+
+
+## Create Classes (Admin) 
+
+<img width="901" alt="Screen Shot 2022-11-13 at 7 04 53 PM" src="https://user-images.githubusercontent.com/72562504/201551766-9020ae49-8691-494f-8501-96af095eec28.png">
+
+## Edit Classes (Admin) 
+
+<img width="896" alt="Screen Shot 2022-11-13 at 7 05 13 PM" src="https://user-images.githubusercontent.com/72562504/201551762-cb14a4ab-f63b-44ff-95e6-db277cf97a29.png">
+
+
+
 
 
 
