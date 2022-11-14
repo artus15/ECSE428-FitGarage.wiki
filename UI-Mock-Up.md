@@ -16,7 +16,7 @@
 <img width="900" alt="Screen Shot 2022-11-13 at 6 44 32 PM" src="https://user-images.githubusercontent.com/72562504/201550883-4a2f3e4a-8878-43cc-857d-46310180ae09.png">
 
 
-## View/Book Classes (User)
+## View/Query/Book Classes (User)
 
 <img width="900" alt="Screen Shot 2022-11-13 at 6 44 51 PM" src="https://user-images.githubusercontent.com/72562504/201550946-a84192d2-2354-4ccb-b160-28d44289bad2.png">
 
