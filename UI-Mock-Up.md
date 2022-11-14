@@ -48,10 +48,14 @@
 
 ## Edit Classes (Admin) 
 
-<img width="896" alt="Screen Shot 2022-11-13 at 7 05 13 PM" src="https://user-images.githubusercontent.com/72562504/201551762-cb14a4ab-f63b-44ff-95e6-db277cf97a29.png">
+<img width="883" alt="Screen Shot 2022-11-13 at 7 29 15 PM" src="https://user-images.githubusercontent.com/72562504/201553031-362bccda-659f-4d1f-a0a8-40f48bf22b34.png">
 
 ## Add/Edit Admins
 
 <img width="884" alt="Screen Shot 2022-11-13 at 7 21 04 PM" src="https://user-images.githubusercontent.com/72562504/201552471-1fd56605-a0af-4d67-89de-042680bf17bc.png">
+
+## Find Users
+
+<img width="887" alt="Screen Shot 2022-11-13 at 7 29 26 PM" src="https://user-images.githubusercontent.com/72562504/201552985-73b6d695-0d18-4532-9768-f0d1107d979d.png">
 
 
