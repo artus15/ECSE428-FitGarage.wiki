@@ -39,7 +39,7 @@
 
 ### Class Description and Reviews
 
-<img width="903" alt="Screen Shot 2022-11-13 at 7 05 04 PM" src="https://user-images.githubusercontent.com/72562504/201551770-1ddc7d1a-60cf-4c5a-b2a9-5f0152bb2268.png">
+<img width="845" alt="Screen Shot 2022-11-13 at 7 52 16 PM" src="https://user-images.githubusercontent.com/72562504/201554342-3a82feca-876e-4c65-9707-679e64301745.png">
 
 ## Admin Views
 
