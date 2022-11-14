@@ -50,9 +50,8 @@
 
 <img width="896" alt="Screen Shot 2022-11-13 at 7 05 13 PM" src="https://user-images.githubusercontent.com/72562504/201551762-cb14a4ab-f63b-44ff-95e6-db277cf97a29.png">
 
+## Add/Edit Admins
 
-
-
-
+<img width="884" alt="Screen Shot 2022-11-13 at 7 21 04 PM" src="https://user-images.githubusercontent.com/72562504/201552471-1fd56605-a0af-4d67-89de-042680bf17bc.png">
 
 
