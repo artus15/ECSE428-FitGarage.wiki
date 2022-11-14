@@ -8,7 +8,6 @@
 
 <img width="865" alt="Screen Shot 2022-11-13 at 7 14 26 PM" src="https://user-images.githubusercontent.com/72562504/201552157-22b75755-51b7-49e8-8e6b-b1f28574a45b.png">
 
-
 ## Landing / Homepage 
 
 ### Before login 
@@ -24,37 +23,39 @@
 
 <img width="900" alt="Screen Shot 2022-11-13 at 6 44 32 PM" src="https://user-images.githubusercontent.com/72562504/201550883-4a2f3e4a-8878-43cc-857d-46310180ae09.png">
 
+## User Views 
 
-## View/Query/Book Classes (User)
+### View/Query/Book Classes 
 
 <img width="900" alt="Screen Shot 2022-11-13 at 6 44 51 PM" src="https://user-images.githubusercontent.com/72562504/201550946-a84192d2-2354-4ccb-b160-28d44289bad2.png">
 
-## View/Cancel Bookings (User)
+### View/Cancel Bookings
 
 <img width="901" alt="Screen Shot 2022-11-13 at 6 44 42 PM" src="https://user-images.githubusercontent.com/72562504/201550934-9217900d-06fa-4f10-bd61-b283a0a78137.png">
 
-## Edit Account and Add Credits (User)
+### Edit Account and Add Credits 
 
 <img width="904" alt="Screen Shot 2022-11-13 at 6 45 12 PM" src="https://user-images.githubusercontent.com/72562504/201550957-dac71e79-01c9-44d0-8bc2-7a86524d9641.png">
 
-## Class Description and Reviews (User)
+### Class Description and Reviews
 
 <img width="903" alt="Screen Shot 2022-11-13 at 7 05 04 PM" src="https://user-images.githubusercontent.com/72562504/201551770-1ddc7d1a-60cf-4c5a-b2a9-5f0152bb2268.png">
 
+## Admin Views
 
-## Create Classes (Admin) 
+### Create Classes 
 
 <img width="901" alt="Screen Shot 2022-11-13 at 7 04 53 PM" src="https://user-images.githubusercontent.com/72562504/201551766-9020ae49-8691-494f-8501-96af095eec28.png">
 
-## Edit Classes (Admin) 
+### Edit Classes 
 
 <img width="883" alt="Screen Shot 2022-11-13 at 7 29 15 PM" src="https://user-images.githubusercontent.com/72562504/201553031-362bccda-659f-4d1f-a0a8-40f48bf22b34.png">
 
-## Add/Edit Admins
+### Add/Edit Admins 
 
 <img width="884" alt="Screen Shot 2022-11-13 at 7 21 04 PM" src="https://user-images.githubusercontent.com/72562504/201552471-1fd56605-a0af-4d67-89de-042680bf17bc.png">
 
-## Find Users
+### Find Users 
 
 <img width="887" alt="Screen Shot 2022-11-13 at 7 29 26 PM" src="https://user-images.githubusercontent.com/72562504/201552985-73b6d695-0d18-4532-9768-f0d1107d979d.png">
 
