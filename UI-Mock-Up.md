@@ -47,7 +47,7 @@
 
 <img width="901" alt="Screen Shot 2022-11-13 at 7 04 53 PM" src="https://user-images.githubusercontent.com/72562504/201551766-9020ae49-8691-494f-8501-96af095eec28.png">
 
-### Edit Classes 
+### Edit/Delete Classes 
 
 <img width="883" alt="Screen Shot 2022-11-13 at 7 29 15 PM" src="https://user-images.githubusercontent.com/72562504/201553031-362bccda-659f-4d1f-a0a8-40f48bf22b34.png">
 
